@@ -307,14 +307,31 @@ function png(width,height,pixels){
 const local=name=>new URL(name,import.meta.url);
 const css=readFileSync(local('rcr-t3-capi.css'),'utf8').replaceAll('\r\n','\n');
 const theme={
- version:1,name:'RCR T3 Capi Theme',appearance:'dark',canvas:'#1b1b1e',accent:'#f5d842',
+ version:1,name:'RCR T3 Capi Theme',appearance:'dark',canvas:'#1b1b1e',accent:'#edd2b4',
  colors:{
-  chrome:'#101011',sidebar:'#101011',toolbar:'#0a0a0c',sidebarBorder:'#222222',sidebarRowActive:'#f5d842',
-  surface:'#222226',surfaceRaised:'#28292d',input:'#28292d',
-  accentForeground:'#0a0a0c',focus:'#f5d842',
-  messageSurface:'#f5d842',messageForeground:'#0a0a0c',
-  messageAction:'#f5d842',messageActionForeground:'#0a0a0c',messageActionHover:'#f8e16b',
-  text:'#f4f3ee',textMuted:'#b4b4bb',border:'#38383e'
+  chrome:'#101011',
+  toolbar:'#101011',toolbarForeground:'#f4f3ee',toolbarBorder:'#4b3e36',
+  toolbarControl:'#2d2520',toolbarControlForeground:'#f4f3ee',toolbarControlHover:'#3f322a',
+  surface:'#241f1c',surfaceRaised:'#28292d',surfaceOverlay:'#2d2520',
+  text:'#f4f3ee',textMuted:'#c7bbb2',border:'#4b3e36',input:'#28292d',
+  focus:'#edd2b4',accentForeground:'#1b1410',
+  secondary:'#372d26',secondaryForeground:'#f4f3ee',
+  muted:'#29221d',mutedForeground:'#c7bbb2',
+  placeholder:'#9c9087',secondaryLabel:'#c7bbb2',iconMuted:'#b8a99e',
+  error:'#e86f6f',errorForeground:'#f5a3a3',errorSurface:'#361f21',
+  warning:'#edd2b4',warningForeground:'#f5e4d0',warningSurface:'#352b25',
+  update:'#7ec4e8',updateForeground:'#a6d8f2',updateSurface:'#1e2d36',
+  accentSurface:'#4b3a2f',accentSurfaceForeground:'#edd2b4',
+  messageSurface:'#27272a',messageForeground:'#f4f3ee',
+  messageAction:'#5c4538',messageActionForeground:'#f5e2cc',messageActionHover:'#705545',
+  codeBackground:'#161413',codeForeground:'#f0ece7',
+  searchMatchBackground:'#4b3a2f',searchMatchForeground:'#f5e8d8',
+  searchMatchActiveBackground:'#edd2b4',searchMatchActiveForeground:'#1b1410',
+  sidebar:'#101011',sidebarForeground:'#f4f3ee',sidebarMutedForeground:'#c2b6ad',
+  sidebarControlSurface:'#29221d',sidebarRowHover:'#352c26',
+  sidebarRowActive:'#2d2520',sidebarRowSelected:'#43352c',sidebarBorder:'#2c2520',
+  terminalBackground:'#151314',terminalForeground:'#f0ece7',terminalCursor:'#edd2b4',
+  terminalSelection:'#4b3a2f',terminalScrollbar:'#4b3e36',terminalScrollbarHover:'#68574c'
  },
  css
 };

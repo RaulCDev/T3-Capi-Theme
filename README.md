@@ -1,6 +1,6 @@
 # T3 Capi Theme
 
-Tema oscuro y ámbar para T3 Code con una capibara en pixel art. Ovillo duerme encima del campo de escritura.
+Tema oscuro en tonos avellana y crema para T3 Code con una capibara en pixel art. Ovillo duerme encima del campo de escritura.
 
 ![Demo del tema con Ovillo sobre el campo de escritura](rcr-t3-capi-vista.png)
 
@@ -8,7 +8,7 @@ Respira y sueña en un ciclo de 6 segundos, sin transiciones ni cambios de figur
 
 ## Probar sin instalar
 
-[Descarga el repositorio en ZIP](https://github.com/RaulCDev/T3-Capi-Theme-RCR/archive/refs/heads/main.zip), descomprímelo y abre [rcr-t3-capi-demo.html](rcr-t3-capi-demo.html) en un navegador moderno. La demo usa el PNG y el CSS del tema sobre una interfaz simplificada.
+[Descarga el repositorio en ZIP](https://github.com/RaulCDev/T3-Capi-Theme/archive/refs/heads/main.zip), descomprímelo y abre [rcr-t3-capi-demo.html](rcr-t3-capi-demo.html) en un navegador moderno. La demo usa el PNG y el CSS del tema sobre una interfaz simplificada.
 
 ## Instalación en T3 Code
 
@@ -30,15 +30,17 @@ Importar únicamente `rcr-t3-capi.json` deja fuera el dibujo. Consulta la [guía
 
 | Uso | Color |
 | --- | --- |
-| Acento, conversación activa, línea de la cabecera y mensajes enviados | `#F5D842` |
+| Acento, foco, avisos y halo activo (Crema) | `#EDD2B4` |
 | Fondo de la conversación | `#1B1B1E` |
-| Barra lateral | `#101011` |
-| Campo de escritura | `#28292D` |
-| Tarjetas | `#27272A` |
+| Barra lateral y cabecera | `#101011` |
+| Campo de escritura y cabecera `Settled` | `#28292D` |
+| Tarjetas y mensajes enviados | `#27272A` |
+| Conversación activa, paneles y detalles (Avellana) | `#2D2520` |
+| Botón de enviar (Castaño tostado) | `#5C4538` / `#F5E2CC` |
 
 ## Compatibilidad
 
-La paleta se ha reconstruido a partir de capturas. En T3 Code hay dos diferencias pendientes de corregir: la barra superior no coincide con el diseño original y algunos textos de la aplicación salen en un tono ámbar que se lee peor. Las tarjetas y la posición de Ovillo dependen de atributos internos de la aplicación (`data-testid="sidebar-row-card"` y `data-chat-composer-main-surface`), que pueden cambiar entre versiones.
+Las tarjetas, la cabecera `Settled`, los controles de cabecera y la posición de Ovillo dependen de atributos internos de la aplicación (`data-testid="sidebar-row-card"`, `data-testid="sidebar-settled-header"`, `data-panel-layout-controls` y `data-chat-composer-main-surface`), que pueden cambiar entre versiones.
 
 ## Archivos de desarrollo
 

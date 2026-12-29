@@ -14,16 +14,18 @@ body{margin:0;background:#1b1b1e;color:#e4e4e7;font:13px/1.5 ui-monospace,Consol
 ul{list-style:none;margin:0;padding:0 4px;flex:1}
 [data-testid]{height:74px;padding:7px 12px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}
 [data-testid] b{font-size:14.5px;font-weight:500;color:#a8a8a8}
+[data-testid][aria-current="page"]{color:#cfc0b5}
+[data-testid][aria-current="page"] b{color:#f4f3ee;font-weight:600}
 [data-slot="sidebar-footer"]{padding:12px 14px}
 main{flex:1;min-width:0;display:flex;flex-direction:column}
-[data-chat-header]{height:40px;padding:7px 14px;background:#0a0a0c}
+[data-chat-header]{height:40px;padding:7px 14px;background:#101011}
 section{flex:1;padding:20px;display:flex;flex-direction:column;gap:14px}
-[data-user-message-bubble]{align-self:flex-end;max-width:85%;padding:8px 13px;border-radius:14px;background:#f5d842;color:#0a0a0c}
-a{color:#f5d842}
+[data-user-message-bubble]{align-self:flex-end;max-width:85%;padding:8px 13px;border-radius:13px;background:#27272a;color:#f4f3ee}
+a{color:#edd2b4}
 form{padding:0 18px 20px}
 form>div{position:relative}
-[data-chat-composer-main-surface]{position:relative;z-index:10;height:108px;padding:15px;border-radius:18px;background:var(--chat-composer-glass-surface);color:#8d8d93}
-button{position:absolute;right:10px;bottom:10px;width:30px;height:30px;border:0;border-radius:50%;background:#f5d842;color:#0a0a0c;font-weight:700}
+[data-chat-composer-main-surface]{position:relative;z-index:10;height:108px;padding:15px;border:1px solid #38383e;border-radius:18px;background:var(--chat-composer-glass-surface);color:#8d8d93}
+button{position:absolute;right:10px;bottom:10px;width:30px;height:30px;border:0;border-radius:9px;background:#5c4538;color:#f5e2cc;font-weight:700}
 @media(max-width:640px){[data-slot="sidebar-inner"]{display:none}}
 </style>
 <link rel="stylesheet" href="rcr-t3-capi.css">
@@ -39,6 +41,6 @@ button{position:absolute;right:10px;bottom:10px;width:30px;height:30px;border:0;
 <div data-slot="sidebar-footer">Ajustes</div></aside>
 <main><header data-chat-header>Tema en pixel art</header>
 <section><div data-user-message-bubble>&iquest;D&oacute;nde duerme Ovillo?</div><div>Encima del <a>campo de escritura</a>, sin tapar la l&iacute;nea.</div></section>
-<form data-chat-composer-form="true" onsubmit="return false"><div><div data-chat-composer-main-surface="true">Escribe un mensaje<button aria-label="Enviar">&uarr;</button></div></div></form>
+<form data-chat-composer-form="true" onsubmit="return false"><div><div data-chat-composer-main-surface="true">Escribe un mensaje<button type="submit" aria-label="Enviar">&uarr;</button></div></div></form>
 </main></div>
 </body></html>
